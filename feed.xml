@@ -9,18 +9,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Noticias del 2026-12-01</title>
-      <description>Buenos días. Estas son las noticias más importantes de The Times, este martes uno de diciembre.
+      <title>Noticias del 2026-12-02</title>
+      <description>Buenos días. Estas son las noticias más importantes de The Times, este miércoles dos de diciembre.
 
-Primero, el tiempo en Londres. Ahora mismo hacen once grados. La máxima será de trece y la mínima de diez. Se espera lluvia entre las ocho de la mañana y las cinco de la tarde, así que lleva paraguas.
+Primero, el tiempo en Londres. Ahora mismo hacen trece grados. La máxima será de catorce y la mínima de nueve. Se espera lluvia entre las nueve de la mañana y la medianoche, así que lleva paraguas.
 
-El tipo de cambio: la libra está a un dólar con treinta centavos y a un euro con veinte céntimos. Frente a la sesión anterior, baja un poco ante el dólar y se mantiene estable ante el euro.
+El tipo de cambio: la libra está a un dólar con treinta y un centavos y a un euro con veinte céntimos. Frente a ayer, sube un poco ante el dólar y se mantiene ante el euro.
 
-Empezamos con la portada. Según The Times, a Andy Burnham le han advertido de que la inteligencia artificial a</description>
-      <guid isPermaLink="false">2026-12-01.mp3</guid>
-      <pubDate>Tue, 01 Dec 2026 06:04:05 +0000</pubDate>
-      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-01.mp3" length="2608128" type="audio/mpeg"/>
-      <itunes:duration>158</itunes:duration>
+Empezamos con la portada. El actor Michael Caine, leyenda del cine británico, ha muerto a los noventa y tres años. The Times ta</description>
+      <guid isPermaLink="false">2026-12-02.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 06:04:19 +0000</pubDate>
+      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-02.mp3" length="2265600" type="audio/mpeg"/>
+      <itunes:duration>143</itunes:duration>
     </item>
   </channel>
 </rss>
