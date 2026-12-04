@@ -9,18 +9,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Noticias del 2026-12-03</title>
-      <description>Buenos días. Estas son las noticias más importantes de The Times, este jueves tres de diciembre.
+      <title>Noticias del 2026-12-04</title>
+      <description>Buenos días. Estas son las noticias más importantes de The Times, este viernes cuatro de diciembre.
 
-Primero, el tiempo en Londres. A las ocho de la mañana hacen nueve grados. La máxima será de once y la mínima de nueve. Se espera una lluvia ligera entre las ocho y las nueve de la mañana, así que si sales temprano, lleva paraguas. El resto del día, sin lluvia prevista.
+Empezamos con el tiempo en Londres. A las ocho de la mañana hacen diez grados. Se espera una máxima de doce y una mínima de siete. Hay una posible lluvia débil entre las nueve y las diez de la mañana, muy poca cantidad, pero conviene llevar paraguas por si acaso.
 
-El tipo de cambio: la libra está a un dólar con treinta centavos y a un euro con veinte céntimos. Frente a ayer, baja un poco ante el dólar y sube un poco ante el euro.
+Pasamos al tipo de cambio. La libra está a un dólar con treinta centavos y a un euro con veinte céntimos. Frente a ayer, baja un poco ante el dólar y se mantiene estable ante el euro.
 
-Empezamos con la portada. The Times informa de que Pedro Sán</description>
-      <guid isPermaLink="false">2026-12-03.mp3</guid>
-      <pubDate>Thu, 03 Dec 2026 06:05:15 +0000</pubDate>
-      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-03.mp3" length="2421120" type="audio/mpeg"/>
-      <itunes:duration>153</itunes:duration>
+Vamos con la portada. The Times informa de que el</description>
+      <guid isPermaLink="false">2026-12-04.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 06:04:02 +0000</pubDate>
+      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-04.mp3" length="2300160" type="audio/mpeg"/>
+      <itunes:duration>154</itunes:duration>
     </item>
   </channel>
 </rss>
