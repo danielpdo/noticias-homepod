@@ -9,18 +9,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Noticias del 2026-12-07</title>
-      <description>Buenos días. Estas son las noticias más importantes de The Times, este lunes siete de diciembre.
+      <title>Noticias del 2026-12-08</title>
+      <description>Buenos días. Estas son las noticias más importantes de The Times, este martes ocho de diciembre.
 
-Empezamos con el tiempo en Londres. A las ocho de la mañana hacen seis grados. La máxima será de siete y la mínima de seis. No se espera lluvia, así que hoy puedes dejar el paraguas en casa.
+Empezamos con el tiempo en Londres. A las ocho de la mañana hacen cinco grados. La máxima será de nueve y la mínima de cinco. Se espera algo de lluvia, poca, entre las ocho y las nueve de la noche, así que si sales tarde, lleva paraguas.
 
-Pasamos al tipo de cambio. La libra está a un dólar con veintinueve centavos y a un euro con veinte céntimos. Frente al día anterior, baja un poco ante el dólar y se mantiene estable ante el euro.
+Pasamos al tipo de cambio. La libra está a un dólar con treinta centavos y a un euro con veinte céntimos. Frente a la última referencia, sube un poco ante el dólar y baja un poco ante el euro.
 
-Vamos con la portada. The Times informa de que la Premier League ha hecho público el veredicto completo de culpa</description>
-      <guid isPermaLink="false">2026-12-07.mp3</guid>
-      <pubDate>Mon, 07 Dec 2026 06:03:52 +0000</pubDate>
-      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-07.mp3" length="2568960" type="audio/mpeg"/>
-      <itunes:duration>157</itunes:duration>
+Vamos con la portada. El caso del Manchester City sigue dando que hab</description>
+      <guid isPermaLink="false">2026-12-08.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 06:04:12 +0000</pubDate>
+      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-08.mp3" length="2503296" type="audio/mpeg"/>
+      <itunes:duration>153</itunes:duration>
     </item>
   </channel>
 </rss>
