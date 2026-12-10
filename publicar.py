@@ -131,6 +131,8 @@ def main():
         indice = indice[-MAX_EPISODIOS:]
         INDICE.write_text(json.dumps(indice, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"Episodio {fecha}: {destino} ({destino.stat().st_size} bytes)")
+        # Copia con nombre fijo para el atajo del iPhone (Get Contents of URL + Play Sound)
+        (RAIZ / f"ultimo{destino.suffix}").write_bytes(destino.read_bytes())
 
     generar_feed(indice)
     print("feed.xml actualizado")

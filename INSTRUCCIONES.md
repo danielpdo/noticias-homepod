@@ -64,7 +64,7 @@ Necesita `OPENAI_API_KEY` en el entorno. Si falla, no publiques nada a medias: i
 error tal cual en tu resumen final.
 
 ## 5. Publicar
-Haz commit de `guiones/`, `episodios/`, `episodios.json` y `feed.xml` con el mensaje
+Haz commit de `guiones/`, `episodios/`, `episodios.json`, `feed.xml` y `ultimo.mp3` con el mensaje
 "Episodio AAAA-MM-DD" y haz push a la rama `main`. GitHub Pages lo sirve desde ahí.
 
 ## Resumen final
