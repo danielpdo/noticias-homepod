@@ -9,18 +9,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Noticias del 2026-12-10</title>
-      <description>Buenos días. Estas son las noticias más importantes de The Times, este jueves 10 de diciembre.
+      <title>Noticias del 2026-12-11</title>
+      <description>Buenos días. Estas son las noticias más importantes de The Times, este viernes 11 de diciembre.
 
-Empezamos con el tiempo en Londres. A las ocho de la mañana hay doce grados. La máxima será de doce y la mínima de nueve. Se espera lluvia entre las siete y las nueve de la mañana, de nuevo entre las doce y las tres de la tarde, y otra vez entre las once y las doce de la noche, así que lleva paraguas.
+Empezamos con el tiempo en Londres. A las ocho de la mañana hay seis grados. La máxima será de siete y la mínima de un grado. No se espera lluvia en todo el día.
 
-En cuanto al cambio, la libra está a un dólar con treinta centavos y a un euro con veinte céntimos. Frente a ayer, sube un poco ante ambas monedas.
+En cuanto al cambio, la libra está a un dólar con treinta centavos y a un euro con veinte céntimos. Frente al día anterior, baja un poco ante el dólar y se mantiene estable ante el euro.
 
-Vamos con las noticias. Desde Latinoamérica, una pe</description>
-      <guid isPermaLink="false">2026-12-10.mp3</guid>
-      <pubDate>Thu, 10 Dec 2026 06:03:53 +0000</pubDate>
-      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-10.mp3" length="2255232" type="audio/mpeg"/>
-      <itunes:duration>137</itunes:duration>
+Vamos con las noticias. Desde Latinoamérica, dos personas han muerto en un intento de asesinato contra el presidente de Colombia. El titular no ofrece m</description>
+      <guid isPermaLink="false">2026-12-11.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 06:03:55 +0000</pubDate>
+      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-11.mp3" length="2286720" type="audio/mpeg"/>
+      <itunes:duration>147</itunes:duration>
     </item>
   </channel>
 </rss>
