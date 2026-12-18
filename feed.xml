@@ -9,18 +9,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Noticias del 2026-12-17</title>
-      <description>Buenos días. Estas son las noticias más importantes de The Times, este jueves 17 de diciembre.
+      <title>Noticias del 2026-12-18</title>
+      <description>Buenos días. Estas son las noticias más importantes de The Times, este viernes 18 de diciembre.
 
-Primero, el tiempo en Londres. Ahora mismo hay seis grados. Se espera una máxima de diez y una mínima de cinco. No se espera lluvia en todo el día, así que hoy no hace falta paraguas.
+Primero, el tiempo en Londres. Ahora mismo hay nueve grados. Se espera una máxima de diez y una mínima de ocho. Hay probabilidad de lluvia entre las siete y las nueve de la mañana, y otra vez entre las diez de la noche y la medianoche, así que lleva paraguas si sales temprano.
 
-Sobre el cambio: la libra está a un dólar con veintiocho centavos y a un euro con diecinueve céntimos. Frente a ayer, baja un poco ante el dólar y también ligeramente ante el euro.
+Sobre el cambio: la libra está a un dólar con veintiocho centavos y a un euro con diecinueve céntimos. Frente a ayer, sube un poco ante el dólar y se mantiene estable ante el euro.
 
-Empezamos por el Reino Unido. La inflación se mantiene en el tres coma seis por ciento, con la bajada de los precios de la gasolina. Adem</description>
-      <guid isPermaLink="false">2026-12-17.mp3</guid>
-      <pubDate>Thu, 17 Dec 2026 06:08:47 +0000</pubDate>
-      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-17.mp3" length="2237568" type="audio/mpeg"/>
-      <itunes:duration>133</itunes:duration>
+Empezamos por el Reino Unido. El Banco de </description>
+      <guid isPermaLink="false">2026-12-18.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 06:08:45 +0000</pubDate>
+      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-18.mp3" length="2307456" type="audio/mpeg"/>
+      <itunes:duration>137</itunes:duration>
     </item>
   </channel>
 </rss>
