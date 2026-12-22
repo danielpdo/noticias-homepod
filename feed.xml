@@ -9,17 +9,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Noticias del 2026-12-21</title>
-      <description>Buenos días. Estas son las noticias más importantes de The Times, este lunes 21 de diciembre.
+      <title>Noticias del 2026-12-22</title>
+      <description>Buenos días. Estas son las noticias más importantes de The Times, este martes 22 de diciembre.
 
-El tiempo en Londres: ahora hay cuatro grados. La máxima será de ocho y la mínima de cuatro. Se espera lluvia entre la una y las seis de la tarde, y otra vez entre las diez y las once de la noche, así que lleva paraguas.
+El tiempo en Londres: ahora hay cuatro grados. La máxima será de ocho y la mínima de cuatro. No se espera lluvia en todo el día.
 
-La libra está a un dólar con veintiocho centavos y a un euro con veinte céntimos. Frente a la sesión anterior, sube un poco ante las dos monedas.
+La libra está a un dólar con veintiocho centavos y a un euro con diecinueve céntimos. Frente a la última referencia, baja un poco ante las dos monedas.
 
-Empezamos con la actualidad internacional. Un supuesto experto nuclear iraní está entre las dos personas muertas en la explosión de un c</description>
-      <guid isPermaLink="false">2026-12-21.mp3</guid>
-      <pubDate>Mon, 21 Dec 2026 06:08:43 +0000</pubDate>
-      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-21.mp3" length="2223360" type="audio/mpeg"/>
+Empezamos con la actualidad internacional. Según The Times, un ataque ucraniano con misiles y drones en el puente de Kerch ha detenido los trenes. Por otro lado, el enviado de Ucrania en el Reino Unido habría sido blanco </description>
+      <guid isPermaLink="false">2026-12-22.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 06:09:00 +0000</pubDate>
+      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-22.mp3" length="2495232" type="audio/mpeg"/>
       <itunes:duration>142</itunes:duration>
     </item>
   </channel>
