@@ -9,18 +9,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Noticias del 2026-12-25</title>
-      <description>Buenos días. Estas son las noticias más importantes de The Times, este viernes veinticinco de diciembre.
+      <title>Noticias del 2026-12-28</title>
+      <description>Buenos días. Estas son las noticias más importantes de The Times, este lunes 28 de diciembre.
 
-Primero, el tiempo en Londres. Ahora mismo hay doce grados. Hoy la máxima será de catorce y la mínima de doce. No se espera lluvia, así que puedes dejar el paraguas en casa.
+Primero, el tiempo en Londres. Ahora mismo hay diez grados. La máxima será de diez y la mínima de seis. No se espera lluvia en todo el día, así que no hará falta paraguas.
 
-Sobre el cambio: la libra está a un dólar con veintiocho centavos y a un euro con diecinueve céntimos. Frente a ayer, sube un poco ante el dólar y baja ligeramente ante el euro.
+Sobre el cambio: según el último dato del Banco Central Europeo, la libra está a un dólar con veintiocho centavos y a un euro con diecinueve céntimos. Sube un poco ante el dólar y baja ligeramente ante el euro.
 
-Empezamos con la portada. Ucrania y Rusia dicen que el alto el fuego de Navidad se mantiene en gran parte. Según The Times, el político brit</description>
-      <guid isPermaLink="false">2026-12-25.mp3</guid>
-      <pubDate>Fri, 25 Dec 2026 06:08:48 +0000</pubDate>
-      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-25.mp3" length="2029824" type="audio/mpeg"/>
-      <itunes:duration>133</itunes:duration>
+Empezamos con la actualidad internacional. Un dron ruso se ha estrellado en Polonia, pocas horas después de que se inter</description>
+      <guid isPermaLink="false">2026-12-28.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 06:08:58 +0000</pubDate>
+      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-28.mp3" length="2367360" type="audio/mpeg"/>
+      <itunes:duration>140</itunes:duration>
     </item>
   </channel>
 </rss>
