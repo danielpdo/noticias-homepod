@@ -9,18 +9,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Noticias del 2026-12-30</title>
-      <description>Buenos días. Estas son las noticias más importantes de The Times, este miércoles treinta de diciembre.
+      <title>Noticias del 2026-12-31</title>
+      <description>Buenos días. Estas son las noticias más importantes de The Times, este jueves 31 de diciembre.
 
-El tiempo en Londres: ahora mismo hay ocho grados, con una máxima de nueve y una mínima de cuatro. No se espera lluvia en todo el día, así que puedes dejar el paraguas en casa.
+En Londres ahora hay cinco grados. Hoy la máxima será de seis y la mínima de cuatro. Se espera algo de lluvia ligera entre las diez y las once de la mañana, así que lleva paraguas.
 
-La libra está a un dólar con veintiocho centavos y a un euro con veinte céntimos. Frente a ayer, se mantiene estable ante el dólar y sube un poco ante el euro.
+La libra está a un dólar con veintisiete centavos y a un euro con veinte céntimos. Frente a ayer, baja ante el dólar y se mantiene estable ante el euro.
 
-Empezamos con la gran noticia internacional, que viene de Cuba. The Times publica un explicativo sobre por qué Trump atacó Cuba, a raíz de los ataques de Est</description>
-      <guid isPermaLink="false">2026-12-30.mp3</guid>
-      <pubDate>Wed, 30 Dec 2026 06:08:47 +0000</pubDate>
-      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-30.mp3" length="2664960" type="audio/mpeg"/>
-      <itunes:duration>172</itunes:duration>
+Empezamos por la portada. El gran tema internacional es Cuba. The Times informa de que el presidente Trump dice que nunca pedirán permiso para defenderse, tras un ataqu</description>
+      <guid isPermaLink="false">2026-12-31.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 06:08:47 +0000</pubDate>
+      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-31.mp3" length="2367360" type="audio/mpeg"/>
+      <itunes:duration>149</itunes:duration>
     </item>
   </channel>
 </rss>
