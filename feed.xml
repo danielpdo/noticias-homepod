@@ -9,18 +9,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Noticias del 2026-12-31</title>
-      <description>Buenos días. Estas son las noticias más importantes de The Times, este jueves 31 de diciembre.
+      <title>Noticias del 2027-01-01</title>
+      <description>Buenos días. Estas son las noticias más importantes de The Times, este viernes 1 de enero. Feliz año nuevo.
 
-En Londres ahora hay cinco grados. Hoy la máxima será de seis y la mínima de cuatro. Se espera algo de lluvia ligera entre las diez y las once de la mañana, así que lleva paraguas.
+Empezamos con el tiempo en Londres. Ahora hace tres grados, y la máxima de hoy será también de tres, con una mínima de un grado. Se espera lluvia entre las siete de la mañana y las dos de la tarde, así que lleva paraguas.
 
-La libra está a un dólar con veintisiete centavos y a un euro con veinte céntimos. Frente a ayer, baja ante el dólar y se mantiene estable ante el euro.
+Sobre el cambio, la libra está a un dólar con veintisiete centavos y a un euro con veinte céntimos. Frente a ayer, sube un poco ante ambas monedas.
 
-Empezamos por la portada. El gran tema internacional es Cuba. The Times informa de que el presidente Trump dice que nunca pedirán permiso para defenderse, tras un ataqu</description>
-      <guid isPermaLink="false">2026-12-31.mp3</guid>
-      <pubDate>Thu, 31 Dec 2026 06:08:47 +0000</pubDate>
-      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2026-12-31.mp3" length="2367360" type="audio/mpeg"/>
-      <itunes:duration>149</itunes:duration>
+Vamos con las noticias. El mundo ha recibido el año 2027 con celebraciones, y The Times las recoge en imágenes.
+
+En Est</description>
+      <guid isPermaLink="false">2027-01-01.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 06:08:55 +0000</pubDate>
+      <enclosure url="https://danielpdo.github.io/noticias-homepod/episodios/2027-01-01.mp3" length="2073600" type="audio/mpeg"/>
+      <itunes:duration>124</itunes:duration>
     </item>
   </channel>
 </rss>
